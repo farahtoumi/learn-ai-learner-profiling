@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Dataset (download from Kaggle, see README)
+data/xAPI-Edu-Data.csv
+# Runtime outputs and third-party documents
+data/history.csv
+data/student_resources/
+experiments/results.json
+# Trained models (recreate with: python main.py)
+models/
+*.pkl
+Project_Report.pdf
